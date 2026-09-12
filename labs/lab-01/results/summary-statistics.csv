@@ -1,0 +1,4 @@
+variable,non_missing,missing,mean,median,sample_sd,range,Q1,Q3
+temperature_degree_c,10869,0,5.05,5.06,0.25,1.41,4.88,5.23
+dissolved_oxygen_percent_saturation,6522,4347,5.71,3.6,5.85,63.1,2.1,7.3
+sensor_depth_measured_m,6522,4347,2.85,2.9,0.11,0.6,2.8,2.9

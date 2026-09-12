@@ -1,0 +1,4 @@
+variable,lower_fence,upper_fence,flagged_count
+temperature_degree_c,4.35,5.76,40
+dissolved_oxygen_percent_saturation,-5.7,15.1,298
+sensor_depth_measured_m,2.65,3.05,297

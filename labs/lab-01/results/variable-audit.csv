@@ -1,0 +1,21 @@
+,data_type,missing_count,non_missing_count,unit,identifier,role
+county,object,0,10869,-,No,Context
+waterbody,object,0,10869,-,No,Context
+station,object,0,10869,-,No,Context
+latitude,float64,0,10869,-,No,Context
+longitude,float64,0,10869,-,No,Context
+deployment_range,object,0,10869,-,No,Context
+string_configuration,object,0,10869,-,No,Context
+sensor_type,object,0,10869,-,No,Context
+sensor_serial_number,object,0,10869,-,Yes,Identifier
+timestamp_utc,datetime64[ns],0,10869,-,No,Context
+sensor_depth_at_deployment_m,float64,0,10869,-,No,Context
+sensor_depth_measured_m,float64,4347,6522,m,No,Measurement
+depth_crosscheck_flag,object,0,10869,-,No,Context
+dissolved_oxygen_percent_saturation,float64,4347,6522,%,No,Measurement
+temperature_degree_c,float64,0,10869,°C,No,Measurement
+qc_flag_dissolved_oxygen_percent_saturation,object,4347,6522,-,No,Quality flag
+qc_flag_temperature_degree_c,object,0,10869,-,No,Quality flag
+qc_comment,float64,10869,0,-,No,Context
+source_row_id,int64,0,10869,-,Yes,Identifier
+month,period[M],0,10869,-,No,Comparison group

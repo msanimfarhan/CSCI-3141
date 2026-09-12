@@ -1,0 +1,11 @@
+source_row_id,timestamp_utc,dissolved_oxygen_percent_saturation,qc_flag_dissolved_oxygen_percent_saturation,qc_comment,decision,reason
+361652,2020-01-15 17:57:00,64.9,Not Evaluated,,Retain,Statistically unusual but not marked invalid by the publisher
+361653,2020-01-15 18:07:00,64.2,Not Evaluated,,Retain,Statistically unusual but not marked invalid by the publisher
+361650,2020-01-15 17:37:00,63.6,Not Evaluated,,Retain,Statistically unusual but not marked invalid by the publisher
+361651,2020-01-15 17:47:00,63.6,Not Evaluated,,Retain,Statistically unusual but not marked invalid by the publisher
+361649,2020-01-15 17:27:00,63.4,Not Evaluated,,Retain,Statistically unusual but not marked invalid by the publisher
+361648,2020-01-15 17:17:00,63.2,Not Evaluated,,Retain,Statistically unusual but not marked invalid by the publisher
+361647,2020-01-15 17:07:00,62.6,Not Evaluated,,Retain,Statistically unusual but not marked invalid by the publisher
+361654,2020-01-15 18:17:00,62.5,Not Evaluated,,Retain,Statistically unusual but not marked invalid by the publisher
+361655,2020-01-15 18:27:00,60.8,Not Evaluated,,Retain,Statistically unusual but not marked invalid by the publisher
+361656,2020-01-15 18:37:00,59.2,Not Evaluated,,Retain,Statistically unusual but not marked invalid by the publisher
