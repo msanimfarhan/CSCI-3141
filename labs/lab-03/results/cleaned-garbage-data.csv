@@ -1,0 +1,239 @@
+Year,Municipality,Region,Garbage
+2015/2016,CBRM,Region1,25056.91
+2015/2016,Inverness County,Region1,2433.09
+2015/2016,Port Hawkesbury,Region1,575.38
+2015/2016,Richmond County,Region1,1119.52
+2015/2016,Victoria County,Region1,
+2015/2016,Antigonish County,Region2,1662.49
+2015/2016,Antigonish Town,Region2,396.28
+2015/2016,Guysborough,Region2,1042.9
+2015/2016,Mulgrave,Region2,128.1
+2015/2016,Pictou,Region2,4174.8
+2015/2016,St Marys,Region2,542.26
+2015/2016,Amherst,Region3,776.89
+2015/2016,CJSMA,Region3,
+2015/2016,Colchester County,Region3,4603.45
+2015/2016,Cumberland County,Region3,
+2015/2016,East Hants,Region3,3305.38
+2015/2016,HRM,Region4,50047.0
+2015/2016,Valley Waste,Region5,9804.93
+2015/2016,Region 6,Region6,14382.49
+2015/2016,Region 7,Region7,6433.0
+2014/2015,CBRM,Region1,22727.4
+2014/2015,Inverness County,Region1,3311.0
+2014/2015,Port Hawkesbury,Region1,523.75
+2014/2015,Richmond County,Region1,1337.6
+2014/2015,Victoria County,Region1,
+2014/2015,Antigonish County,Region2,1682.72
+2014/2015,Antigonish Town,Region2,
+2014/2015,Canso,Region2,
+2014/2015,Guysborough,Region2,
+2014/2015,Mulgrave,Region2,133.79
+2014/2015,Pictou,Region2,3991.31
+2014/2015,St Marys,Region2,495.88
+2014/2015,Amherst,Region3,739.45
+2014/2015,CJSMA,Region3,
+2014/2015,Colchester County,Region3,4454.34
+2014/2015,Cumberland County,Region3,
+2014/2015,East Hants,Region3,3353.13
+2014/2015,"Municipality of Cumberland, Springhill Services",Region3,408.89
+2014/2015,HRM,Region4,57818.0
+2014/2015,Annapolis Royal,Region5,
+2014/2015,Valley Waste,Region5,7986.11
+2014/2015,Region 6,Region6,13473.63
+2014/2015,Region 7,Region7,5507.0
+2016/2017,CBRM,Region1,23903.94
+2016/2017,Antigonish Town,Region2,420.7
+2016/2017,Region 6,Region6,15423.84
+2016/2017,Colchester County,Region3,4312.61
+2016/2017,Guysborough,Region2,708.75
+2016/2017,East Hants,Region3,3172.86
+2016/2017,Valley Waste,Region5,9383.56
+2016/2017,Richmond County,Region1,1188.84
+2016/2017,Cumberland County,Region3,2415.25
+2016/2017,Port Hawkesbury,Region1,534.42
+2016/2017,Region 7,Region7,6244.0
+2016/2017,Amherst,Region3,735.62
+2016/2017,Mulgrave,Region2,105.87
+2016/2017,HRM,Region4,44588.0
+2016/2017,St Marys,Region2,479.44
+2016/2017,Antigonish County,Region2,1735.67
+2016/2017,Victoria County,Region1,988.35
+2016/2017,Pictou,Region2,4014.04
+2016/2017,Inverness County,Region1,2702.14
+2018/2019,CBRM,Region1,14026.52
+2018/2019,Inverness County,Region1,2522.67
+2018/2019,Port Hawkesbury,Region1,544.0
+2018/2019,Richmond County,Region1,1265.04
+2018/2019,Victoria County,Region1,
+2018/2019,Antigonish County,Region2,1689.95
+2018/2019,Antigonish Town,Region2,438.96
+2018/2019,Guysborough,Region2,713.04
+2018/2019,Mulgrave,Region2,100.58
+2018/2019,Pictou,Region2,3556.24
+2018/2019,St Marys,Region2,502.4
+2018/2019,Amherst,Region3,744.58
+2018/2019,Colchester County,Region3,4131.51
+2018/2019,East Hants,Region3,3213.21
+2018/2019,Cumberland County,Region3,1872.44
+2018/2019,HRM,Region4,45318.0
+2018/2019,Annapolis County,Region5,1158.13
+2018/2019,Valley Waste,Region5,6629.34
+2018/2019,Region 6,Region6,18951.76
+2018/2019,Region 7,Region7,6925.0
+2019/2020,CBRM,Region1,15167.14
+2019/2020,Inverness County,Region1,
+2019/2020,Port Hawkesbury,Region1,544.27
+2019/2020,Richmond County,Region1,1366.4
+2019/2020,Victoria County,Region1,
+2019/2020,Antigonish County,Region2,1729.18
+2019/2020,Antigonish Town,Region2,444.3
+2019/2020,Guysborough,Region2,668.87
+2019/2020,Mulgrave,Region2,96.97
+2019/2020,Pictou,Region2,3602.62
+2019/2020,St Marys,Region2,507.84
+2019/2020,Amherst,Region3,777.76
+2019/2020,Colchester County,Region3,4211.17
+2019/2020,East Hants,Region3,3196.97
+2019/2020,Cumberland County,Region3,
+2019/2020,HRM,Region4,46125.0
+2019/2020,Annapolis County,Region5,
+2019/2020,Valley Waste,Region5,5080.99
+2019/2020,Region 6,Region6,21844.67
+2019/2020,Region 7,Region7,7405.0
+2020/2021,CBRM,Region1,17489.28
+2020/2021,Inverness County,Region1,
+2020/2021,Port Hawkesbury,Region1,491.77
+2020/2021,Richmond County,Region1,1206.38
+2020/2021,Victoria County,Region1,913.0
+2020/2021,Antigonish County,Region2,1811.32
+2020/2021,Antigonish Town,Region2,532.0
+2020/2021,Guysborough,Region2,695.65
+2020/2021,Mulgrave,Region2,120.31
+2020/2021,Pictou,Region2,3811.58
+2020/2021,St Marys,Region2,533.51
+2020/2021,Amherst,Region3,839.1
+2020/2021,Colchester County,Region3,4817.31
+2020/2021,East Hants,Region3,3615.3
+2020/2021,Cumberland County,Region3,
+2020/2021,HRM,Region4,51510.64
+2020/2021,Annapolis County,Region5,
+2020/2021,Valley Waste,Region5,6302.78
+2020/2021,Region 6,Region6,18562.91
+2020/2021,Region 7,Region7,7333.0
+2021/2022,CBRM,Region1,15311.0
+2021/2022,Inverness County,Region1,1709.0
+2021/2022,Port Hawkesbury,Region1,1899.0
+2021/2022,Richmond County,Region1,1238.0
+2021/2022,Victoria County,Region1,1198.0
+2021/2022,Antigonish County,Region2,2458.0
+2021/2022,Antigonish Town,Region2,562.0
+2021/2022,Guysborough,Region2,1735.0
+2021/2022,Mulgrave,Region2,141.0
+2021/2022,Pictou,Region2,3763.0
+2021/2022,St Marys,Region2,544.0
+2021/2022,Amherst,Region3,867.0
+2021/2022,Colchester County,Region3,4783.0
+2021/2022,East Hants,Region3,3570.0
+2021/2022,Cumberland County,Region3,2270.0
+2021/2022,HRM,Region4,49495.0
+2021/2022,Annapolis County,Region5,763.0
+2021/2022,Valley Waste,Region5,8970.0
+2021/2022,Barrington,Region6,2349.0
+2021/2022,Chester,Region6,2311.0
+2021/2022,Clarkes Harbour,Region6,299.0
+2021/2022,MJSB,Region6,4960.0
+2021/2022,Shelburne,Region6,1064.0
+2021/2022,Queens,Region6,1972.0
+2021/2022,Lunenburg,Region6,370.0
+2021/2022,West Hants,Region6,2200.0
+2021/2022,Clare,Region7,1299.0
+2021/2022,Digby,Region7,2640.0
+2021/2022,Yarmouth County Solid Waste,Region7,3756.0
+2022/2023,CBRM,Region1,16422.0
+2022/2023,Inverness County,Region1,2343.0
+2022/2023,Port Hawkesbury,Region1,393.0
+2022/2023,Richmond County,Region1,1274.0
+2022/2023,Victoria County,Region1,1385.0
+2022/2023,Antigonish County,Region2,2415.0
+2022/2023,Antigonish Town,Region2,450.0
+2022/2023,Guysborough,Region2,782.0
+2022/2023,Mulgrave,Region2,186.0
+2022/2023,Pictou,Region2,4566.0
+2022/2023,St Marys,Region2,557.0
+2022/2023,Amherst,Region3,843.0
+2022/2023,Colchester County,Region3,4471.0
+2022/2023,East Hants,Region3,4545.0
+2022/2023,Cumberland County,Region3,2270.0
+2022/2023,HRM,Region4,48351.0
+2022/2023,Annapolis County,Region5,2526.0
+2022/2023,Valley Waste,Region5,7472.0
+2022/2023,Barrington,Region6,2202.0
+2022/2023,Chester,Region6,4455.0
+2022/2023,Clarkes Harbour,Region6,310.0
+2022/2023,MJSB,Region6,4680.0
+2022/2023,Shelburne,Region6,1156.0
+2022/2023,Queens,Region6,2715.0
+2022/2023,Lunenburg,Region6,374.0
+2022/2023,West Hants,Region6,3870.0
+2022/2023,Clare,Region7,1339.0
+2022/2023,Digby,Region7,2567.0
+2022/2023,Yarmouth County Solid Waste,Region7,3737.0
+2023/2024,Cape Breton Regional Municipality,Region1,19775.18
+2023/2024,Inverness,Region1,2365.0
+2023/2024,Port Hawkesbury,Region1,307.65
+2023/2024,Richmond,Region1,2133.0
+2023/2024,Victoria,Region1,2337.0
+2023/2024,Antigonish County,Region2,24960.65
+2023/2024,Antigonish Town,Region2,441.21
+2023/2024,Guysborough & Canso,Region2,1835.92
+2023/2024,Mulgrave,Region2,128.79
+2023/2024,Pictou,Region2,4417.55
+2023/2024,St. Mary's,Region2,327.29
+2023/2024,Amherst,Region3,867.39
+2023/2024,Colchester,Region3,4799.05
+2023/2024,East Hants,Region3,4354.48
+2023/2024,Cumberland & Springhill,Region3,2601.75
+2023/2024,Halifax Regional Municipality,Region4,49123.0
+2023/2024,Annapolis County,Region5,1771.0
+2023/2024,Valley Waste Resource Management,Region5,6061.0
+2023/2024,Municipality of Barrington,Region6,2110.39
+2023/2024,Municipality of Chester,Region6,2645.54
+2023/2024,Town of Clarke's Harbour,Region6,293.38
+2023/2024,Municipal Joint Services Board,Region6,4955.51
+2023/2024,Shelburne Shared Services Board,Region6,1008.25
+2023/2024,Region of Queen's Municipality,Region6,3932.31
+2023/2024,Town of Lunenburg,Region6,369.87
+2023/2024,West Hants Regional Municipality,Region6,4175.31
+2023/2024,Municipality of Clare,Region7,1333.6
+2023/2024,Digby,Region7,2009.72
+2023/2024,Yarmouth County Solid Waste park Authority,Region7,3863.67
+2024/2025,Cape Breton Regional Municipality,Region1,14386.77
+2024/2025,Inverness,Region1,2171.0
+2024/2025,Port Hawkesbury,Region1,275.79
+2024/2025,Richmond,Region1,1034.0
+2024/2025,Victoria,Region1,1211.0
+2024/2025,Antigonish County,Region2,4619.3
+2024/2025,Antigonish Town,Region2,432.43
+2024/2025,Guysborough & Canso,Region2,2402.84
+2024/2025,Mulgrave,Region2,86.94
+2024/2025,Pictou,Region2,4586.91
+2024/2025,St Marys,Region2,403.82
+2024/2025,Amherst,Region3,929.19
+2024/2025,Colchester,Region3,4666.3
+2024/2025,East Hants,Region3,4262.0
+2024/2025,Cumberland & Springhill,Region3,2661.37
+2024/2025,HRM,Region4,47969.0
+2024/2025,Annapolis County,Region5,1884.06
+2024/2025,Valley Waste Resource Management,Region5,8180.38
+2024/2025,Municipality of Barrington,Region6,2080.85
+2024/2025,Municipality of Chester,Region6,2618.78
+2024/2025,Town of Clarke's Harbour,Region6,340.33
+2024/2025,Municipal Joint Services Board,Region6,4904.79
+2024/2025,Shelburne Shared Services Board,Region6,1158.28
+2024/2025,Region of Queen's Municipality,Region6,3834.52
+2024/2025,Town of Lunenburg,Region6,707.86
+2024/2025,West Hants Regional Municipality,Region6,3968.07
+2024/2025,Municipality of Clare,Region7,1224.44
+2024/2025,Digby,Region7,2531.83
+2024/2025,Yarmouth County Solid Waste park Authority,Region7,3670.19
