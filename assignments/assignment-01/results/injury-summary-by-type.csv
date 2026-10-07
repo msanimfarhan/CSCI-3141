@@ -1,0 +1,5 @@
+,TotalFatalCount,TotalFatalCount,TotalFatalCount,TotalFatalCount,TotalFatalCount,TotalFatalCount,TotalFatalCount,TotalFatalCount,TotalSeriousCount,TotalSeriousCount,TotalSeriousCount,TotalSeriousCount,TotalSeriousCount,TotalSeriousCount,TotalSeriousCount,TotalSeriousCount,TotalMinorCount,TotalMinorCount,TotalMinorCount,TotalMinorCount,TotalMinorCount,TotalMinorCount,TotalMinorCount,TotalMinorCount
+,count,mean,std,min,25%,50%,75%,max,count,mean,std,min,25%,50%,75%,max,count,mean,std,min,25%,50%,75%,max
+OccTypeID_DisplayEng,,,,,,,,,,,,,,,,,,,,,,,,
+ACCIDENT,8739.0,0.23229202425906853,2.5528169243685337,0.0,0.0,0.0,0.0,229.0,8739.0,0.14589769996567112,0.5352081363394156,0.0,0.0,0.0,0.0,13.0,8739.0,0.28904909028492964,0.9503503105392648,0.0,0.0,0.0,0.0,33.0
+INCIDENT,20738.0,4.8220657729771434e-05,0.006944109570691654,0.0,0.0,0.0,0.0,1.0,20738.0,0.0002893239463786286,0.024053941142818586,0.0,0.0,0.0,0.0,3.0,20738.0,0.024688976757642974,0.2594000485743414,0.0,0.0,0.0,0.0,15.0

@@ -1,0 +1,9 @@
+Check,Count
+Rows before join,29477
+Rows after join,29477
+Occurrences matched to passenger records,16536
+Occurrences without passenger records,12941
+Occurrences without any injury records,4407
+Passenger IDs outside subset but in full source,10446
+Passenger IDs absent from full occurrence source,0
+Injury IDs absent from full occurrence source,0

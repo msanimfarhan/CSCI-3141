@@ -1,0 +1,17 @@
+Column,Type,Unit,Missing,Identifier,Role
+OccID,string,Not applicable,0,True,Unique occurrence key
+OccNo,string,Not applicable,0,True,Public occurrence reference
+OccDate,datetime64[ns],Date,0,False,Occurrence date; filtering and year derivation
+OccTime,string,Time,81,False,Occurrence time; descriptive context
+OccTypeID_DisplayEng,string,Not applicable,0,False,Occurrence type; comparison group
+OccClassID_DisplayEng,string,Not applicable,0,False,Investigation classification; interpretation context
+OccRegionID_DisplayEng,string,Not applicable,15,False,Occurrence region; grouping
+ProvinceID_DisplayEng,string,Not applicable,473,False,Province or territory; grouping
+CountryID_DisplayEng,string,Not applicable,0,False,Occurrence country; geographic filter
+TotalFatalCount,Int64,People,0,False,Fatality count; numeric measure
+TotalSeriousCount,Int64,People,0,False,Serious injury count; numeric measure
+TotalMinorCount,Int64,People,0,False,Minor injury count; numeric measure
+TotalNoneCount,Int64,People,0,False,Uninjured occupant count; numeric measure
+TotalUnknownCount,Int64,People,0,False,Unknown-status occupant count; numeric measure
+Year,Int64,Calendar year,0,False,Calendar year derived from OccDate; grouping
+PassengerFatalityStatus,object,Not applicable,12941,False,Passenger fatality status derived from available injury records

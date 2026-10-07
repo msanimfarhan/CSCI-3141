@@ -1,0 +1,3 @@
+OccTypeID_DisplayEng,Occurrences,Mean_fatalities,Mean_serious_injuries,Mean_minor_injuries,Passenger_fatality_yes,Passenger_status_unknown,No_passenger_record
+ACCIDENT,8739,0.23229202425906853,0.14589769996567112,0.28904909028492964,430,2736,4913
+INCIDENT,20738,4.8220657729771434e-05,0.0002893239463786286,0.024688976757642974,0,11738,8028
