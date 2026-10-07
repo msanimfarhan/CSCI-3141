@@ -8,8 +8,8 @@ Course: CSCI 3141
 Assignment Number: assignment-01
 Repository URL: https://github.com/msanimfarhan/CSCI-3141
 
-SUBMISSION_SHA=
-SUBMISSION_URL=
+SUBMISSION_SHA= 627602cd5dbdc116679a7e40a316640f715cb483
+SUBMISSION_URL= https://github.com/msanimfarhan/CSCI-3141/commit/627602cd5dbdc116679a7e40a316640f715cb483
 
 ## Dataset
 
