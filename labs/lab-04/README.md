@@ -12,9 +12,9 @@ Lab Number: lab-04
 
 Repository URL: https://github.com/msanimfarhan/CSCI-3141
 
-SUBMISSION_SHA=
+SUBMISSION_SHA= 83fea2d4c6e8c4bbdc0bd9ba55e5886585cb65e4
 
-SUBMISSION_URL=
+SUBMISSION_URL= https://github.com/msanimfarhan/CSCI-3141/commit/83fea2d4c6e8c4bbdc0bd9ba55e5886585cb65e4
 
 
 ## Dataset
