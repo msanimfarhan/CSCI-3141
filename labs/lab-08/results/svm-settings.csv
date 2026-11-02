@@ -1,0 +1,16 @@
+model,fold,svc__C,svc__class_weight,svc__gamma
+Tuned SVM,1,100,,0.01
+Tuned SVM,2,1000,,0.001
+Tuned SVM,3,1000,,0.001
+Tuned SVM,4,10,,0.01
+Tuned SVM,5,1000,,0.001
+SVM weight search,1,100,,0.01
+SVM weight search,2,100,balanced,0.01
+SVM weight search,3,1000,,0.001
+SVM weight search,4,100,balanced,0.0001
+SVM weight search,5,100,balanced,0.001
+Weighted SVM,1,1000,balanced,0.0001
+Weighted SVM,2,100,balanced,0.01
+Weighted SVM,3,1000,balanced,0.001
+Weighted SVM,4,100,balanced,0.0001
+Weighted SVM,5,100,balanced,0.001
