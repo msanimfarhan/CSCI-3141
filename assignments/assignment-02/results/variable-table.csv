@@ -1,0 +1,12 @@
+Variable,Type,Unit,Role,Missing (%)
+OccID,Identifier,—,Row key,0.0
+OccDate,Date,—,Time-ordered evaluation,0.0
+Fatal,Binary,0 or 1,Target,0.0
+AircraftAge,Numeric,Years,Predictor,2.15
+NumberOfEngine,Numeric,Engines,Predictor,0.31
+SignedLatitude,Numeric,Degrees,Predictor,2.32
+SignedLongitude,Numeric,Degrees,Predictor,2.32
+Month,Categorical,Calendar month,Predictor,0.0
+OperatorTypeID,Categorical,—,Predictor,0.03
+AircraftTypeID,Categorical,—,Predictor,0.01
+OccRegionID,Categorical,—,Predictor,0.04
