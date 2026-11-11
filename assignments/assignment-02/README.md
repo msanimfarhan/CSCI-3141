@@ -55,5 +55,5 @@ The notebook also records these versions in `results/software-versions.csv`.
 
 ## Submission
 
-SUBMISSION_SHA= PENDING
-SUBMISSION_URL= PENDING
+SUBMISSION_SHA= 8dde52e96d0108029043eaab14d67522a65ac419
+SUBMISSION_URL= https://github.com/msanimfarhan/CSCI-3141/commit/8dde52e96d0108029043eaab14d67522a65ac419
