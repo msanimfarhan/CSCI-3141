@@ -5,8 +5,8 @@ GitHub Username: msanimfarhan
 Course: CSCI 3141
 Lab Number: lab-09
 
-SUBMISSION_SHA=
-SUBMISSION_URL=
+SUBMISSION_SHA= ce1b990d124416b78556731b7a30624de60a931d
+SUBMISSION_URL= https://github.com/msanimfarhan/CSCI-3141/commit/ce1b990d124416b78556731b7a30624de60a931d
 
 ## Dataset
 
