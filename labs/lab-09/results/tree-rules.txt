@@ -1,0 +1,61 @@
+|--- bark_share <= 0.1421
+|   |--- Dbh <= 22.7500
+|   |   |--- bark_share <= 0.0702
+|   |   |   |--- wood_share <= 0.7122
+|   |   |   |   |--- Dbh <= 2.6500
+|   |   |   |   |   |--- class: Black Spruce
+|   |   |   |   |--- Dbh >  2.6500
+|   |   |   |   |   |--- class: White Spruce
+|   |   |   |--- wood_share >  0.7122
+|   |   |   |   |--- class: Tamarack Larch
+|   |   |--- bark_share >  0.0702
+|   |   |   |--- bark_share <= 0.1088
+|   |   |   |   |--- crown_share <= 0.2719
+|   |   |   |   |   |--- wood_share <= 0.8356
+|   |   |   |   |   |   |--- bark_share <= 0.0853
+|   |   |   |   |   |   |   |--- class: Black Spruce
+|   |   |   |   |   |   |--- bark_share >  0.0853
+|   |   |   |   |   |   |   |--- class: Black Spruce
+|   |   |   |   |   |--- wood_share >  0.8356
+|   |   |   |   |   |   |--- class: Tamarack Larch
+|   |   |   |   |--- crown_share >  0.2719
+|   |   |   |   |   |--- Height <= 2.0700
+|   |   |   |   |   |   |--- class: Black Spruce
+|   |   |   |   |   |--- Height >  2.0700
+|   |   |   |   |   |   |--- class: Black Spruce
+|   |   |   |--- bark_share >  0.1088
+|   |   |   |   |--- Height <= 19.8900
+|   |   |   |   |   |--- class: Black Spruce
+|   |   |   |   |--- Height >  19.8900
+|   |   |   |   |   |--- class: Trembling Aspen
+|   |--- Dbh >  22.7500
+|   |   |--- bark_share <= 0.1028
+|   |   |   |--- Height <= 22.6550
+|   |   |   |   |--- bark_share <= 0.0720
+|   |   |   |   |   |--- wood_share <= 0.6885
+|   |   |   |   |   |   |--- class: White Spruce
+|   |   |   |   |   |--- wood_share >  0.6885
+|   |   |   |   |   |   |--- class: Tamarack Larch
+|   |   |   |   |--- bark_share >  0.0720
+|   |   |   |   |   |--- class: White Spruce
+|   |   |   |--- Height >  22.6550
+|   |   |   |   |--- wood_share <= 0.8277
+|   |   |   |   |   |--- class: White Spruce
+|   |   |   |   |--- wood_share >  0.8277
+|   |   |   |   |   |--- class: Tamarack Larch
+|   |   |--- bark_share >  0.1028
+|   |   |   |--- Height <= 22.1850
+|   |   |   |   |--- class: Balsam Fir
+|   |   |   |--- Height >  22.1850
+|   |   |   |   |--- class: Trembling Aspen
+|--- bark_share >  0.1421
+|   |--- Height <= 16.3500
+|   |   |--- bark_share <= 0.1920
+|   |   |   |--- Height <= 8.9150
+|   |   |   |   |--- class: Black Spruce
+|   |   |   |--- Height >  8.9150
+|   |   |   |   |--- class: Trembling Aspen
+|   |   |--- bark_share >  0.1920
+|   |   |   |--- class: Trembling Aspen
+|   |--- Height >  16.3500
+|   |   |--- class: Trembling Aspen
