@@ -1,0 +1,4 @@
+model,test_rmse_ph
+Training mean,0.7726661245203732
+Linear regression,0.6582391671928997
+Pruned tree,0.6251649254327317

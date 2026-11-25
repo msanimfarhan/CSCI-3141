@@ -1,0 +1,37 @@
+case,source_row_index,order,predictor,credit_ph
+Lowest,698,calcium > sulphate > colour,calcium,-0.675675963655288
+Lowest,698,calcium > sulphate > colour,sulphate,0.0
+Lowest,698,calcium > sulphate > colour,colour,-0.44037785694271836
+Lowest,698,calcium > colour > sulphate,calcium,-0.675675963655288
+Lowest,698,calcium > colour > sulphate,colour,-0.44037785694271836
+Lowest,698,calcium > colour > sulphate,sulphate,0.0
+Lowest,698,sulphate > calcium > colour,sulphate,0.14647237157109494
+Lowest,698,sulphate > calcium > colour,calcium,-0.822148335226383
+Lowest,698,sulphate > calcium > colour,colour,-0.44037785694271836
+Lowest,698,sulphate > colour > calcium,sulphate,0.14647237157109494
+Lowest,698,sulphate > colour > calcium,colour,-0.183527131458189
+Lowest,698,sulphate > colour > calcium,calcium,-1.0789990607109123
+Lowest,698,colour > calcium > sulphate,colour,-0.16458233844175219
+Lowest,698,colour > calcium > sulphate,calcium,-0.9514714821562542
+Lowest,698,colour > calcium > sulphate,sulphate,0.0
+Lowest,698,colour > sulphate > calcium,colour,-0.16458233844175219
+Lowest,698,colour > sulphate > calcium,sulphate,0.12752757855465813
+Lowest,698,colour > sulphate > calcium,calcium,-1.0789990607109123
+Near median,1050,calcium > sulphate > colour,calcium,-0.3314762636743067
+Near median,1050,calcium > sulphate > colour,sulphate,0.14781003258731396
+Near median,1050,calcium > sulphate > colour,colour,0.13924422867080377
+Near median,1050,calcium > colour > sulphate,calcium,-0.3314762636743067
+Near median,1050,calcium > colour > sulphate,colour,0.09946016333628815
+Near median,1050,calcium > colour > sulphate,sulphate,0.18759409792182957
+Near median,1050,sulphate > calcium > colour,sulphate,0.14647237157109494
+Near median,1050,sulphate > calcium > colour,calcium,-0.3301386026580877
+Near median,1050,sulphate > calcium > colour,colour,0.13924422867080377
+Near median,1050,sulphate > colour > calcium,sulphate,0.14647237157109494
+Near median,1050,sulphate > colour > calcium,colour,0.08208426077239839
+Near median,1050,sulphate > colour > calcium,calcium,-0.2729786347596823
+Near median,1050,colour > calcium > sulphate,colour,0.07829530216911085
+Near median,1050,colour > calcium > sulphate,calcium,-0.3103114025071294
+Near median,1050,colour > calcium > sulphate,sulphate,0.18759409792182957
+Near median,1050,colour > sulphate > calcium,colour,0.07829530216911085
+Near median,1050,colour > sulphate > calcium,sulphate,0.15026133017438248
+Near median,1050,colour > sulphate > calcium,calcium,-0.2729786347596823
