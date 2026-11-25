@@ -7,8 +7,8 @@
 - Course: CSCI 3141
 - Lab Number: lab-10
 
-SUBMISSION_SHA=
-SUBMISSION_URL=
+SUBMISSION_SHA= fe05308a6468d4b0a9744bb87a20a43cb05a2076
+SUBMISSION_URL= https://github.com/msanimfarhan/CSCI-3141/commit/fe05308a6468d4b0a9744bb87a20a43cb05a2076
 
 ## Dataset
 
