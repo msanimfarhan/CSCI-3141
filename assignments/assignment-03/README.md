@@ -7,8 +7,8 @@
 - Course: CSCI 3141
 - Assignment: assignment-03
 
-SUBMISSION_SHA=
-SUBMISSION_URL=
+SUBMISSION_SHA= c9cb68f327085a726eea05dfe18f6530644c4741
+SUBMISSION_URL= https://github.com/msanimfarhan/CSCI-3141/commit/c9cb68f327085a726eea05dfe18f6530644c4741
 
 ## Analytical question
 
