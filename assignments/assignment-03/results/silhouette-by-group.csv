@@ -1,0 +1,5 @@
+Method,Group,Average silhouette,Negative scores
+K-means,1,0.31248559771406237,0
+K-means,2,0.25995061573892186,8
+Ward,1,0.32587671816582325,8
+Ward,2,0.19141652746990587,28
